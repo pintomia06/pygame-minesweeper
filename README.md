@@ -29,15 +29,15 @@ A classic Minesweeper game built with Python and Pygame.
 
 ## Controls
 
-|          Input          |     Action    |
--------------------------------------------
-|       Left click        | Reveal a tile |
-|       Right click       | Place/remove a flag |
+| Input | Action |
+|---|---|
+| Left click | Reveal a tile |
+| Right click | Place/remove a flag |
 | Click a revealed number | Reveal neighboring tiles if the correct number of flags is placed |
-|           1–4           | Change difficulty |
-|            R            | Restart |
-|            H            | Show/hide help |
-|         Escape          | Close the help menu |
+| 1–4 | Change difficulty |
+| R | Restart |
+| H | Show/hide help |
+| Escape | Close the help menu |
 
 ## Requirements
 
