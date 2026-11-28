@@ -12,6 +12,21 @@ A classic Minesweeper game built with Python and Pygame.
 - Animated win and loss effects.
 - In-game help menu.
 
+
+## Screenshots
+
+### Gameplay
+![Gameplay](game.png)
+
+### How to Play
+![How to Play](how-to-play.png)
+
+### Victory
+![Victory](win.png)
+
+### Defeat
+![Defeat](lost.png)
+
 ## Controls
 
 |          Input          |     Action    |
